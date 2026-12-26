@@ -1,0 +1,14 @@
+name = "steam-card"
+main = "src/worker.ts"
+compatibility_date = "2025-02-14"
+
+[vars]
+# 可选：默认主题 (dark | light | steam | tokyo-night | dracula | nord | catppuccin)
+DEFAULT_THEME = "dark"
+# 可选：默认语言 (zh | en)
+DEFAULT_LANG = "zh"
+# 可选：默认 Steam ID（当请求未传 steamid 参数时使用）
+# DEFAULT_STEAM_ID = "76561198000000000"
+
+# 生产环境请使用 secret 配置 Steam API Key：
+# npx wrangler secret put STEAM_API_KEY
